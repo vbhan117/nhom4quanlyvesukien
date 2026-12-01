@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="UI\LoginForm.cs;UI\MainForm.cs;UI\AccountEditor.cs;UI\AccountsPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\LoginForm.Designer.cs" DependentUpon="LoginForm.cs" />
+    <EmbeddedResource Update="UI\LoginForm.resx" DependentUpon="LoginForm.cs" />
+    <Compile Update="UI\MainForm.Designer.cs" DependentUpon="MainForm.cs" />
+    <EmbeddedResource Update="UI\MainForm.resx" DependentUpon="MainForm.cs" />
+    <Compile Update="UI\AccountEditor.Designer.cs" DependentUpon="AccountEditor.cs" />
+    <EmbeddedResource Update="UI\AccountEditor.resx" DependentUpon="AccountEditor.cs" />
+    <Compile Update="UI\AccountsPage.Designer.cs" DependentUpon="AccountsPage.cs" />
+    <EmbeddedResource Update="UI\AccountsPage.resx" DependentUpon="AccountsPage.cs" />
+  </ItemGroup>
+</Project>
